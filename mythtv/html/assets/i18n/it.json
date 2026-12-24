@@ -230,10 +230,6 @@
             "damaged": "Danneggiato",
             "delete_details": "Questa operazione eliminerà la regola di registrazione",
             "delete_rule": "Elimina regola di registrazione",
-<<<<<<< HEAD
-=======
-            "deletewarning": "Questa operazione eliminerà definitivamente il file di registrazione. Non sarà possibile annullarla. Inoltre, se hai selezionato più righe, tutte le registrazioni selezionate nei gruppi \"Eliminati\" e \"LiveTV\" verranno eliminate in modo permanente. Non riceverai alcun avviso per ciascun elemento. Sei sicuro?",
->>>>>>> cafa968fbf (Updated italian translations in it.json)
             "description": "Descrizione",
             "dont_rec": "Non registrare",
             "download": "Scarica registrazione",
@@ -380,24 +376,6 @@
         "settings": {
             "heading": "Impostazioni"
         },
-<<<<<<< HEAD
-=======
-        "statistics": {
-            "channel_head": "Canale",
-            "channels_head": "Canali principali",
-            "episodecount_head": "Numero di episodi",
-            "firstrecdate_head": "Prima registrazione",
-            "heading": "Statistiche di registrazione",
-            "lastrecdate_head": "Ultima registrazione",
-            "menu": "Statistiche",
-            "recorded_head": "Registrato",
-            "rectime_head": "Totale registrato",
-            "runtime_head": "Durata complessiva",
-            "showcount_head": "Numero di programmi",
-            "shows_head": "I migliori programmi",
-            "title_head": "Titolo"
-        },
->>>>>>> cafa968fbf (Updated italian translations in it.json)
         "status": {
             "backends_detail": "Backend: {{ Name }} è un {{ Type }} su IP {{ IP }}",
             "backends_none": "Nessun Backend",
@@ -1236,11 +1214,7 @@
             "recpri_desc": "Se la priorità degli ingressi non è uguale per tutti, lo scheduler potrebbe decidere di registrare un programma in un momento successivo, così da poter effettuare la registrazione su un ingresso con una priorità più elevata.",
             "recpri_label": "Priorità ingresso",
             "scan_title": "Ricerca canali",
-<<<<<<< HEAD
-            "schedgrp_desc": "Accorpa tutti gli input virtuali su questo dispositivo come gruppo. Questo è più efficiente rispetto a pianificaee ciascun input individualmente. Inoltre, gli ingressi virtuali verranno aggiunti automaticamente secondo necessità per soddisfare il carico di registrazione.",
-=======
             "schedgrp_desc": "Pianifica tutti gli input virtuali su questo dispositivo come un gruppo. Questa soluzione è più efficiente rispetto alla pianificazione dei singoli input. Inoltre, gli input virtuali verranno aggiunti automaticamente, secondo necessità, per gestire il carico di registrazione.",
->>>>>>> cafa968fbf (Updated italian translations in it.json)
             "schedgrp_label": "Programma come gruppo",
             "schedorder_desc": "Se le priorità e gli altri fattori sono uguali, lo schedulatore sceglierà l'input disponibile con il valore più basso, diverso da zero. L'impostazione di questo valore su zero renderà l'input non disponibile per lo schedulatore.",
             "schedorder_label": "Ordine programmato",
@@ -1324,12 +1298,7 @@
             "enableupdates_label": "Abilita Aggiornamenti",
             "mustenable": "Le modifiche non possono essere salvate a meno che non si faccia clic sul pulsante Abilita aggiornamenti o si riavvii in Modalità limitata.",
             "mustrestart": "Una volta terminati gli aggiornamenti, riavviare il backend.",
-<<<<<<< HEAD
-            "restart_desc": "Riavviare il backend e riprendere il normale funzionamento.",
-=======
-            "recordingsoon": "Sono presenti registrazioni attive o in sospeso. Fare attenzione a apportare modifiche prima che siano completate.",
             "restart_desc": "Riavvia il backend e riprende il normale funzionamento.",
->>>>>>> cafa968fbf (Updated italian translations in it.json)
             "restart_label": "Riavvia il funzionamento completo del backend",
             "restart_label_short": "Riavvia backend",
             "restart_webonly_desc": "Ciò abiliterà gli aggiornamenti e disabiliterà tutte le operazioni di backend. Utilizzare l’opzione nel caso di problemi durante la configurazione delle schede di acquisizione.",
@@ -1346,7 +1315,7 @@
                 "DBTIMEZONE": "Il backend non può essere avviato normalmente perché i fusi orari del database non sono stati impostati.",
                 "IPADDRESS": "Il backend non è riuscito ad avviarsi normalmente perché, in <Generale>, <Indirizzo Host>, l'<Indirizzo IP primario> non è stato impostato.",
                 "SCHEMAUPDATE": "Impossibile avviare normalmente il backend perché l'Aggiornamento Schema Database non è riuscito.",
-                "WEBONLYPARM": "Il backend è in modalità limitata a causa della richiesta dell'utente o del parametro \”solo web\”."
+                "WEBONLYPARM": "Il backend è in modalità limitata a causa della richiesta dell'utente o del parametro \"solo web\"."
             }
         },
         "misc": {
@@ -1394,7 +1363,7 @@
             "hardwaremjpeghdecimation_label": "Decimazione orizzontale",
             "hardwaremjpegquality_label": "Qualità",
             "hardwaremjpegvdecimation_label": "Decimazione verticale",
-            "height_desc": "Altezza da utilizzare per la codifica. Nota: le schede PVR-x50 potrebbero generare effetti di \”ghosting\” (immagini fantasma) se questo parametro è impostato su 480 o 576 rispettivamente per gli standard NTSC e PAL.",
+            "height_desc": "Altezza da utilizzare per la codifica. Nota: le schede PVR-x50 potrebbero generare effetti di \"ghosting\" (immagini fantasma) se questo parametro è impostato su 480 o 576 rispettivamente per gli standard NTSC e PAL.",
             "height_label": "Altezza immagine",
             "highres_label": "Alta risoluzione",
             "lang_dual": "Doppia lingua",
